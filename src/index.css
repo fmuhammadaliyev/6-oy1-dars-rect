@@ -1,0 +1,104 @@
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  width: 100%;
+  max-width: 920px;
+  margin: 0 auto;
+  height: 500px;
+  padding-top: 100px;
+}
+
+/* Har bir card */
+.card {
+  flex: 1;
+  height: 100%;
+  padding: 50px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Ranglar */
+.cr1 {
+  background-color: #e28625;
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+}
+
+.cr2 {
+  background-color: #006971;
+}
+
+.cr3 {
+  background-color: #004140;
+  border-top-right-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+
+/* Sarlavha */
+.h1 {
+  position: absolute;
+  font-size: 32px;
+  text-transform: uppercase;
+  padding-top: 150px;
+}
+.p1 {
+  padding-top: 230px;
+}
+
+/* Tugmalar */
+.btn {
+  background-color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: bold;
+  align-self: flex-start;
+  transition: 0.3s;
+}
+
+.btn1 {
+  color: #e28625;
+}
+.btn2 {
+  color: #006971;
+}
+.btn3 {
+  color: #004140;
+}
+
+/* Hover */
+.btn1:hover {
+  background-color: #e28625;
+  color: white;
+}
+.btn2:hover {
+  background-color: #006971;
+  color: white;
+}
+.btn3:hover {
+  background-color: #004140;
+  color: white;
+}
+
+/* 📱 Responsive */
+
+@media (max-width: 700px) {
+  .container {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    margin: 0 auto;
+  }
+
+  .card {
+    border-radius: 0;
+  }
+
+  .btn {
+    align-self: start;
+  }
+}
